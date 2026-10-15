@@ -1,4 +1,3 @@
-![pause CI](https://github.com/freesteam13600/est-ce-la-pause/actions/workflows/ci.yml/badge.svg)
 # est-ce-la-pause
 
 Une question universelle. Une réponse définitive.
