@@ -1,0 +1,11 @@
+{
+  "name": "est-ce-la-pause",
+  "version": "1.0.0",
+  "description": "Répond à la question la plus importante du quotidien",
+  "main": "pause.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node pause.js"
+  },
+  "license": "MIT"
+}
