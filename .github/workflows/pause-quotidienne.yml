@@ -1,0 +1,31 @@
+name: Pause quotidienne
+on:
+  schedule:
+    - cron: "7 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pause:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Constater la pause
+        run: |
+          {
+            echo "### $(date -u +'%Y-%m-%d %H:%M') UTC"
+            echo "Réponse : \`$(node pause.js)\`"
+            echo ""
+          } >> HISTORIQUE.md
+      - name: Consigner dans les annales
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add HISTORIQUE.md
+          git diff --cached --quiet || git commit -m "pause: relevé du jour"
+          git push
