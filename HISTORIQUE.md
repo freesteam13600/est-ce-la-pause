@@ -100,3 +100,6 @@ Réponse : `PRESQUE — la fin approche, tiens bon`
 ### 2027-01-01 17:17 UTC
 Réponse : `PRESQUE — la fin approche, tiens bon`
 
+### 2027-01-02 16:10 UTC
+Réponse : `OUI — c'est le week-end, pause permanente`
+
